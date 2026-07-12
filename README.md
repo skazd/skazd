@@ -13,7 +13,7 @@ I am a backend developer and student focusing on low-level programming, reverse 
 
 | Category | Technologies |
 | :--- | :--- |
-| **Low-Level & Memory** | `C++` (RPM/WPM, Memory Scanning, Address Hooking, Process Injection) |
+| **Low-Level & Memory** | `C++` (Memory Scanning, Address Hooking, Process Injection) |
 | **Scripting Environments** | `Lua` `Luau` (Roblox Environment, VM Modifications, Global Environments) |
 | **Backend & Automation** | `C#` (.NET) `Python` (Automation Scripts, Secure REST APIs) |
 | **Tools & Software** | `Git` `Visual Studio` `x64dbg` `Cheat Engine` `IDA Pro` |
