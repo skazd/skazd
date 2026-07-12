@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm [Nicole] 👋
 
 <p align="left">
   <img src="https://shields.io" alt="Status"/>
