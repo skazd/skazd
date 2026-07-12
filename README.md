@@ -1,4 +1,4 @@
-# Hi there, I'm [Nicole] 👋
+# Hi there, I'm Nicole 👋
 ### 🚀 About Me
 I am a backend developer and student focusing on low-level programming, reverse engineering, and memory manipulation. I specialize in the Roblox development ecosystem, creating advanced execution tools, manipulating process memory, and optimizing custom Luau environments.
 
