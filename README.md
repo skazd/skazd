@@ -1,10 +1,4 @@
 # Hi there, I'm [Nicole] 👋
-
-<p align="left">
-  <img src="https://shields.io" alt="Status"/>
-  <img src="https://shields.io" alt="Focus"/>
-</p>
-
 ### 🚀 About Me
 I am a backend developer and student focusing on low-level programming, reverse engineering, and memory manipulation. I specialize in the Roblox development ecosystem, creating advanced execution tools, manipulating process memory, and optimizing custom Luau environments.
 
@@ -32,20 +26,3 @@ I am a backend developer and student focusing on low-level programming, reverse 
 - **Backend Architecture:** Developing secure Key Systems (licensing), implementing secure hardware ID (HWID) authentication, and managing relational databases.
 
 ---
-
-### 📊 GitHub Analytics
-
-<p align="left">
-  <img src="https://vercel.app" alt="GitHub Stats" height="150" />
-  <img src="https://vercel.app" alt="Top Languages" height="150" />
-</p>
-
----
-
-### 🔗 Connect With Me
-
-<p align="left">
-  <a href="https://discord.com" target="_blank">
-    <img src="https://shields.io" alt="Discord" />
-  </a>
-</p>
